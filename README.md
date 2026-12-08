@@ -4,15 +4,15 @@
  
   <img width="1389" height="310" alt="image" src="https://github.com/user-attachments/assets/354e9c84-310e-42b8-a8fa-08ee25ee6726" />
 
-  <h3>A Passionate Software Developer from Bulgaria <img width="16" height="15" alt="image" src="https://github.com/user-attachments/assets/a8d08e05-b209-4a42-baf0-7a7f663e1a6e" /></h3>
+  <h3>Software Engineer from Bulgaria <img width="16" height="15" alt="image" src="https://github.com/user-attachments/assets/a8d08e05-b209-4a42-baf0-7a7f663e1a6e" /></h3>
 </div>
 
 ---
 <!-- ABOUT -->
 ### About Me
 
+- 💻 Software Engineer at **DraftKings**
 - 🎓 Computer Science student at **New Bulgarian University**
-- 💻 Software Engineering Intern at **DraftKings**
 - ⚛️ Building web apps with **React**, **Next.js**, **TypeScript**, and **Tailwind CSS**
 - 🧠 Also working with **C++**, algorithms, data structures, and OOP
 - 🚀 Interested in full-stack development, SaaS products, and AI-powered tools
@@ -20,9 +20,6 @@
 
 ### Connect with me
 <p align="left">
-  <a href="https://www.linkedin.com/in/dilyanyanev/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; margin-right: 8px;">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
-  </a>
   <a href="mailto:dilyanyanev365@gmail.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
     <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail" />
   </a>
