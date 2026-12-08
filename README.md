@@ -18,13 +18,6 @@
 - 🚀 Interested in full-stack development, SaaS products, and AI-powered tools
 - 📚 Currently improving my skills in **TypeScript**, **Next.js**, and modern frontend architecture
 
-### Connect with me
-<p align="left">
-  <a href="mailto:dilyanyanev365@gmail.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail" />
-  </a>
-</p>
-
 ### Main skills
 [![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,express,c,cpp,cmake,java,html,css,sass&perline=14)](https://skillicons.dev)
 
